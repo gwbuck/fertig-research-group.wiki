@@ -42,4 +42,5 @@ Download the latest stable versions of WinFSP and SSHFS-Win from GitHub.
 | WinFSP | SSHFS-Win |
 |---|---|
 | [WinFSP Releases](https://github.com/billziss-gh/winfsp/releases) | [SSHFS-Win Releases](https://github.com/billziss-gh/sshfs-win/releases) |
+
 Download the .msi installers for each.
