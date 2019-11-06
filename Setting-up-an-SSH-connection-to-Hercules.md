@@ -30,3 +30,15 @@ Once the SSH connection is established, you must log in to Hercules with the use
 PuTTY will prompt you to type this information in a terminal window. There is a delay of several seconds after entering your user name before you are prompted to provide your password. The terminal will provide no feedback as you type your password (no stars or dots will appear for the characters you type), but it is working. Just press enter when you are done typing your password and you will have access to a command prompt, just like if you opened a terminal while sitting at Hercules.
 
 To log out of the system and close PuTTY, simply type `exit` or `logout` at the command prompt.
+
+# SSH file transfer
+SSH also allows us to easily transfer files to and from Hercules over the network.
+
+## Install WinFSP and SSHFS-Win
+We recommend using WinFSP with the SSHFS-Win filesystem to create a seamless experience when navigating both local and remote filesystems. Other file transfer programs similar to traditional FTP clients work equally well.
+
+Download the latest stable versions of WinFSP and SSHFS-Win from GitHub.
+
+| WinFSP | SSHFS-Win |
+|---|---|
+| [WinFSP Releases](https://github.com/billziss-gh/winfsp/releases) | [SSHFS-Win Releases](https://github.com/billziss-gh/sshfs-win/releases) |
