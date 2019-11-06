@@ -6,7 +6,7 @@ An SSH client allows you to connect to your command shell on Hercules over the n
 2. configure the client to connect to Hercules
 3. log in via SSH
 4. run the desired commands
-5. logout of Hercules and close the SSH connection
+5. logout of Hercules and close the SSH connection.
 
 ## Install an SSH client
 If you use Windows, the most widespread and easy to use shell client is PuTTY. Most of the group's documentation assumes you use PuTTY.
