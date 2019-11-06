@@ -35,10 +35,11 @@ To log out of the system and close PuTTY, simply type `exit` or `logout` at the 
 SSH also allows us to easily transfer files to and from Hercules over the network.
 
 ## Install WinFSP and SSHFS-Win
-We recommend using WinFSP with the SSHFS-Win filesystem to create a seamless experience when navigating both local and remote filesystems. Other file transfer programs similar to traditional FTP clients work equally well.
+For Windows, we recommend using WinFSP with the SSHFS-Win filesystem to create a seamless experience when navigating both local and remote filesystems. Other file transfer programs similar to traditional FTP clients work equally well.
 
 Download the latest stable versions of WinFSP and SSHFS-Win from GitHub.
 
 | WinFSP | SSHFS-Win |
 |---|---|
 | [WinFSP Releases](https://github.com/billziss-gh/winfsp/releases) | [SSHFS-Win Releases](https://github.com/billziss-gh/sshfs-win/releases) |
+Download the .msi installers for each.
