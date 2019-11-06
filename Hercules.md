@@ -1,4 +1,5 @@
 Hercules is a workstation for the Fertig Research Group running Abaqus and R.
+
 | Parameter | Value |
 |---|---|
 | Name | Hercules |
@@ -9,5 +10,5 @@ Hercules is a workstation for the Fertig Research Group running Abaqus and R.
 | RAM |  |
 | HDDs |  |
 
-==Tutorials==
+# Tutorials
 [[Setting up an SSH connection to Hercules]]
