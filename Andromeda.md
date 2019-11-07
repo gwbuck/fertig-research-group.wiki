@@ -1,4 +1,4 @@
-Andromeda is a workstation capable of running Abaqus studies.
+Andromeda is a workstation in the Fertig Research Group capable of running Abaqus studies.
 
 | Parameter | Value |
 |---|---|
