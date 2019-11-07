@@ -52,7 +52,7 @@ This procedure adds your home directory on Hercules as a network drive to your W
 2. A dialog will open asking what network folder you want to map. Select an unused drive letter from the drop-down list and type `\\sshfs\username@10.2.28.30` into the **Folder** box. Replace `username` with your Hercules user name when you type this in.
 3. Check the **Reconnect at sign-in** box to permanently map this drive to your computer. Check the **Connect using different credentials** box to enter the password for your account on Hercules. Now click the **Finish** button.
 
-4. You will now be prompted to enter your password for Hercules, do so, check the box labels **Remember me**, and click **OK**. You may be prompted for your network credentials next, but you can ignore this and click **Cancel**. If the Map Network Drive dialog remains open you can exit it by clicking **Cancel** as well.
+4. You will now be prompted to enter your password for Hercules, do so, check the box labeled **Remember me**, and click **OK**. You may be prompted for your network credentials next, but you can ignore this and click **Cancel**. If the Map Network Drive dialog remains open you can exit it by clicking **Cancel** as well.
 
 5. Verify that the connection works by navigating File Explorer to **This PC** and checking that `username@10.2.28.30 (\\sshfs)` appears under Network locations.
 
