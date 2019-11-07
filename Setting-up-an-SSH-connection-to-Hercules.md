@@ -44,3 +44,16 @@ Download the latest stable versions of WinFSP and SSHFS-Win from GitHub.
 | [WinFSP Releases](https://github.com/billziss-gh/winfsp/releases) | [SSHFS-Win Releases](https://github.com/billziss-gh/sshfs-win/releases) |
 
 Download the .msi installers for each.
+
+## Map network drives
+This procedure adds your home directory on Hercules as a network drive to your Windows PC.
+
+1. Open File Explorer and right-click on **This PC** in the left pane; select **Map network drive...**
+2. A dialog will open asking what network folder you want to map. Select an unused drive letter from the drop-down list and type `\\sshfs\username@10.2.28.30` into the **Folder** box. Replace `username` with your Hercules user name when you type this in.
+3. Check the **Reconnect at sign-in** box to permanently map this drive to your computer. Check the **Connect using different credentials** box to enter the password for your account on Hercules. Now click the **Finish** button.
+
+4. You will now be prompted to enter your password for Hercules, do so, check the box labels **Remember me**, and click **OK**. You may be prompted for your network credentials next, but you can ignore this and click **Cancel**. If the Map Network Drive dialog remains open you can exit it by clicking **Cancel** as well.
+
+5. Verify that the connection works by navigating File Explorer to **This PC** and checking that `username@10.2.28.30 (\\sshfs)` appears under Network locations.
+
+You can mount any directory on Hercules in the same way by appending the path to the desired directory relative to your home in step 2 above. For instance, to map your scratch directory enter `\\sshfs\username@10.2.28.39\..\..\scratch\username` instead.
