@@ -14,7 +14,7 @@ If you use Windows, the most widespread and easy to use shell client is PuTTY. M
 Download and install the latest version of PuTTY from the [download PuTTY webpage](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).
 
 ## Configure the SSH client
-Open PuTTY by double-clicking the desktop shortcut or the Windows program menu.
+Open PuTTY by double-clicking the desktop shortcut or from the Windows program menu.
 
 | IP Address | Port|
 | --- | --- |
