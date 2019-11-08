@@ -20,9 +20,9 @@ Open PuTTY by double-clicking the desktop shortcut or from the Windows program m
 | --- | --- |
 | 10.2.28.30 | 22 |
 
-To configure PuTTY simply type Hercules's IP address in the "Host Name (or IP address)" box, ensure the port is set correctly in the "Port" box, and click the "Open" button.
+To configure PuTTY simply type Hercules's IP address in the **Host Name (or IP address)** box, ensure the port is set correctly in the **Port** box, and click the **Open** button.
 
-You can save these settings so you don't have to type the IP address each time you open PuTTY by typing a descriptive name in the box labeled "Saved Sessions" and clicking the "Save" button to the right of the list of saved sessions. Then, to initiate an SSH connection to Hercules, just double-click on the name in the list.
+You can save these settings so you don't have to type the IP address each time you open PuTTY by typing a descriptive name in the box labeled **Saved Sessions** and clicking the **Save** button to the right of the list of saved sessions. Then, to initiate an SSH connection to Hercules, just double-click on the name in the list.
 
 ## Logging in and out of Hercules
 Once the SSH connection is established, you must log in to Hercules with the user name and password created for you on the system.
