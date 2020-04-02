@@ -9,7 +9,7 @@ Example:
 
 `>>> coords = g[0][1]  # this assigns the tuple of coordinates for the actual location of the object`
 
-`>>> vert = v.findAt((coords, ))  # this returns the object at coords in a way that we can use without failure`
+`>>> vert = v.findAt(coords, )  # this returns the object at coords in a way that we can use without failure`
 
 `>>> vert`
 
