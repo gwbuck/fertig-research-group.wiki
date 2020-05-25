@@ -15,3 +15,4 @@ These are useful external resources you my find useful while scripting Abaqus.
 ## Abaqus scripting howtos
 Howtos, created by research group members, that document how to overcome some of the more common challenges you may encounter while scripting Abaqus.
 * [[getClosest]]
+* [[Exception handling]]
